@@ -478,7 +478,8 @@
     "name": "HK-Toman Slice",
     "category": "Toman",
     "packing": "SP, 12ea x 140 g",
-    "img": "images/HK-TOX0002OEM.webp?v=1"
+    "img": "images/HK-TOX0002OEM.webp?v=1",
+    "back": "images/HK-TOX0002OEM-back.webp"
   },
   {
     "code": "FP-CGX0002C",
